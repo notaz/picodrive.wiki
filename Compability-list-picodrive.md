@@ -27,7 +27,7 @@ FIFA Soccer '96 (Europe) (En,Fr,De,Es,It,Sv)			| Works poor |	Main menu text sli
 Golf Magazine 36 Great Holes Starring Fred Couples (Europe)	|	Works fine |
 Golf Magazine 36 Great Holes Starring Fred Couples (Japan, USA)	|	Works fine |
 Knuckles' Chaotix (Europe)			| Works good | Graphics are glitched up on the "Player Select" screen
-Kolibri (USA, Europe)						|	Works fine |
+Kolibri (USA, Europe)						|	Works fine | segfault 2d stage the (w) (!)
 Metal Head (Europe) (En,Ja)					|	Works fine |
 Metal Head (Japan, USA) (En,Ja)					|	Works fine |
 Mortal Kombat II (Europe)					|	Works fine |
