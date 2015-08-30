@@ -1,4 +1,4 @@
-Picodrive Sega 32X Compatibility list (27th Agust 2015)
+Picodrive Sega 32X Compatibility list (until the commits at27th Agust 2015)
 
 Tested on:
 * Debian GNU Linux 5.0.8 ARM armv6 setup buld
@@ -6,6 +6,8 @@ Tested on:
 
 Used the yet tested and retest again due the test made was on a non valid operatin system.
 I tested in a RIM real operatin system using linux.
+
+GAMES THAT NOT APPEARS HERE MAY NOT WORK!
 
 Rom game name  | Compatibility | notes
 ---------------------------------------------------------------- | -------------------------|-----
@@ -28,6 +30,7 @@ Golf Magazine 36 Great Holes Starring Fred Couples (Europe)	|	Works fine |
 Golf Magazine 36 Great Holes Starring Fred Couples (Japan, USA)	|	Works fine |
 Knuckles' Chaotix (Europe)			| Works good | Graphics are glitched up on the "Player Select" screen
 Kolibri (USA, Europe)						|	Works fine | segfault 2d stage the (w) (!)
+Kolibri (Wold)						|	Dont work | segfault 2d stage
 Metal Head (Europe) (En,Ja)					|	Works fine |
 Metal Head (Japan, USA) (En,Ja)					|	Works fine |
 Mortal Kombat II (Europe)					|	Works fine |
